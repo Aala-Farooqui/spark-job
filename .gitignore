@@ -3,8 +3,9 @@ __pycache__/
 
 # Docker
 *.log
-.env
 # /data
 
 # Byte-compiled / optimized / DLL files
 *.py[cod]
+config.bat
+node_modules

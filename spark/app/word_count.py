@@ -2,6 +2,8 @@
 
 from pyspark.sql import SparkSession
 
+import utils.transport
+import utils.session
 # Initialize Spark Session
 spark = SparkSession.builder.appName("WordCount").getOrCreate()
 
